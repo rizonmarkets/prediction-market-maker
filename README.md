@@ -2,6 +2,8 @@
 
 Open-source market-making bots for prediction markets, in TypeScript on [Bun](https://bun.sh). They price each market from Polymarket and Kalshi, or from a live feed, and quote both sides on [Rizon](https://rizon.markets) through its public API, exactly as your own code would. Rizon runs these same bots as its own market makers.
 
+To trade the same books by hand first, with $1,000 of paper and no sign-up: [Bitcoin Up or Down](https://rizon.markets/bitcoin-up-or-down), or [paper trading for prediction markets](https://rizon.markets/prediction-market-paper-trading).
+
 | Market | Ids | Fair value from |
 |---|---|---|
 | Bitcoin | `BTC-15s`, `BTC-1m`, `BTC-5m` | Spot (Coinbase and Kraken) and realised volatility |
