@@ -17,13 +17,13 @@
     "elections",
     "rizon"
   ],
-  "homepage": "https://github.com/PlathsOven/prediction-market-maker#readme",
+  "homepage": "https://github.com/rizonmarkets/prediction-market-maker#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/PlathsOven/prediction-market-maker.git"
+    "url": "git+https://github.com/rizonmarkets/prediction-market-maker.git"
   },
   "bugs": {
-    "url": "https://github.com/PlathsOven/prediction-market-maker/issues"
+    "url": "https://github.com/rizonmarkets/prediction-market-maker/issues"
   },
   "license": "MIT",
   "private": true,

@@ -39,7 +39,7 @@ It's all paper money. Every Rizon account starts with $1,000 of it and can refil
 You need [Bun](https://bun.sh) 1.2 or later. There are no dependencies to install.
 
 ```sh
-git clone https://github.com/PlathsOven/prediction-market-maker && cd prediction-market-maker
+git clone https://github.com/rizonmarkets/prediction-market-maker && cd prediction-market-maker
 bun src/read.ts                            # read every source and print the ladders it would quote (no orders)
 bun src/audit.ts --latency 30              # every fair value beside an independent reference; how fast feed books follow
 RIZON_KEY=rz_… bun src/main.ts             # quote every market, as you
